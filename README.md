@@ -1,6 +1,13 @@
 # GEO-Microarray-Probe-to-Gene-Conversion
 Automated Python pipeline for Affymetrix GEO microarray probe annotation, gene symbol conversion, duplicate probe aggregation, and gene-level expression matrix generation.
 
+![Python](https://img.shields.io/badge/Python-3.x-blue)
+![Bioinformatics](https://img.shields.io/badge/Bioinformatics-Genomics-green)
+![Google Colab](https://img.shields.io/badge/Google-Colab-orange)
+![BCFtools](https://img.shields.io/badge/Variant%20Calling-BCFtools-purple)
+![SnpEff](https://img.shields.io/badge/Annotation-SnpEff-red)
+![NGS](https://img.shields.io/badge/NGS-Whole%20Genome%20Sequencing-blue) 
+
 **Automated Affymetrix Microarray Annotation and Gene-Level Expression Matrix Generation Using Python**
 
 ## Overview
