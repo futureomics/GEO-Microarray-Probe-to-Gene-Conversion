@@ -204,21 +204,26 @@ openpyxl>=3.1.0
 requests>=2.31.0
 xlrd>=2.0.1
 
-👩‍🔬 Author
+
+**👩‍🔬 Author**
 Dr. Nilofer Shaikh
 
 Researcher | Bioinformatics | Computational Biology | Genomics | Multi-Omics Data Analysis
 
-Future Omics — Bioinformatics Made Easy
+
+**Future Omics — Bioinformatics Made Easy**
 
 Google Scholar
 YouTube Channel
 Subscribe to Future Omics
-🤝 Contributions
+
+
+
+**🤝 Contributions**
 Contributions, suggestions, and improvements are welcome. Feel free to open an issue or submit a pull request.
 
 
-⭐ Support
+**⭐ Support**
 If you find this repository useful, consider giving it a star and sharing it with the bioinformatics research community.
 
 Follow Future Omics — Bioinformatics Made Easy for more bioinformatics pipelines, computational biology tutorials, and genomics workflows.
