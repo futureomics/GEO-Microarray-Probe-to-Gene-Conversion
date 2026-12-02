@@ -195,21 +195,7 @@ This project is intended for academic, educational, and research purposes.
 
 ### **GitHub repository structure**
 
-GEO-Probe-to-Gene-Conversion/
-│
-├── README.md
-├── GEO_Probe_to_Gene_Conversion.ipynb
-├── scripts/
-│   └── probe_to_gene.py
-│
-├── data/
-│   ├── input/
-│   └── output/
-│
-├── results/
-│   ├── gene_expression.csv
-│   └── probe_mapping.csv
-│
+
 └── requirements.txt
 
 pandas>=2.0.0
